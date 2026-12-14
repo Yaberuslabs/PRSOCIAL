@@ -1,0 +1,17 @@
+{
+  "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+  "delay_follow_min": 3,
+  "delay_follow_max": 4,
+  "delay_antar_tugas": 2,
+  "delay_antrean_kosong": 2,
+  "max_riwayat_sukses": 5,
+  "max_riwayat_gagal": 5,
+  "endpoints": {
+    "profile": "https://pr.social/profile",
+    "wallet_list": "https://pr.social/api/cabinet/wallet/list",
+    "tasks_list": "https://pr.social/api/cabinet/tasks/list",
+    "task_start": "https://pr.social/api/tasks/{id}/start",
+    "task_check": "https://pr.social/api/tasks/{id}/api-check",
+    "task_cancel": "https://pr.social/api/tasks/{id}/cancel"
+  }
+}
